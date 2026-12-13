@@ -128,6 +128,8 @@ main{max-width:var(--max-width);margin:0 auto;padding:80px 20px 100px}
 .char-card:hover{border-color:var(--hud);transform:translateY(-4px)}
 .char-card img{width:100%;height:220px;object-fit:cover;border-radius:8px;margin-bottom:10px;background:#000}
 .char-card .lead{font-size:14px;white-space:pre-line;margin:6px 0 0}
+.char-card .lead a{color:var(--accent);text-decoration:none;transition:text-shadow .2s}
+.char-card .lead a:hover{text-decoration:underline;text-shadow:0 0 10px rgba(0,209,255,.5)}
 
 /* MODAL */
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:200;padding:20px}
@@ -425,6 +427,7 @@ They’re your main source of equipment and resources — everything you need be
     <div class="char-card">
       <strong>Redwick Studios</strong>
       <p class="lead">Independent game development studio and creator of After They Left. Focused on immersive open-world survival experiences, atmospheric storytelling, and player-driven exploration.</p>
+      <p class="lead">Contact: <a href="mailto:contact@redwickstudios.com">contact@redwickstudios.com</a></p>
     </div>
     <div class="char-card">
       <strong>Cameron Younger</strong>
